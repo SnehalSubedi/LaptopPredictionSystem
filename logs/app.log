@@ -1,0 +1,543 @@
+2025-11-21 14:26:06,017 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 14:26:06,020 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 14:26:06,020 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 14:26:06,453 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 14:26:06,454 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 14:26:06,454 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 14:26:24,297 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-21 14:26:24,297 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-21 16:53:41,271 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 16:53:41,273 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 16:53:41,273 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 16:53:41,825 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 16:53:41,825 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 16:53:41,825 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 16:54:00,573 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-21 16:54:00,573 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-21 19:11:27,960 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 19:11:27,962 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:11:27,962 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:11:28,567 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:11:28,567 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 19:11:28,567 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 19:12:40,644 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-21 19:12:40,644 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-21 19:12:41,568 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 19:12:41,570 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:12:41,571 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:12:42,000 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:12:42,000 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 19:12:42,000 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 19:13:04,577 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 19:13:04,579 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:13:04,579 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:13:04,991 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:13:04,991 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 19:13:04,991 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 19:13:09,605 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-21 19:13:09,605 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-21 19:14:30,547 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-21 19:14:30,550 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:14:30,574 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:14:31,037 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:14:31,037 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-21 19:14:31,037 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-21 19:16:40,852 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 524, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-21 19:16:40,853 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:16:40,853 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:16:40,855 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:16:40,861 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-21 19:17:08,736 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I7: 'Intel Core i7'>, 'hdd': 0, 'ssd': 524, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-21 19:17:08,738 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:17:08,738 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:17:08,740 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:17:08,789 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2025-11-21 19:17:08,792 - LaptopPricePredictor - INFO - Prediction saved with ID: f32de687-5236-41bf-a390-02d30af6b9ac
+2025-11-21 19:17:47,599 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 524, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-21 19:17:47,600 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-21 19:17:47,600 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-21 19:17:47,601 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-21 19:17:47,604 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-21 19:18:52,304 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-21 19:18:52,304 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 19:05:41,232 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 19:05:41,235 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:05:41,235 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:05:41,812 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:05:41,812 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 19:05:41,812 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 19:06:31,521 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.AMD_PROCESSOR: 'AMD Processor'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 19:06:31,522 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:06:31,522 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:06:31,524 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:06:31,543 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2025-11-22 19:06:31,545 - LaptopPricePredictor - INFO - Prediction saved with ID: 311fa2a1-ace2-4f4e-b633-7be807e33f25
+2025-11-22 19:06:57,118 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 19:06:57,118 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:06:57,118 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:06:57,121 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:06:57,124 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-22 19:07:28,192 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 19:07:28,192 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:07:28,192 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:07:28,194 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:07:28,196 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-22 19:07:29,596 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 19:07:29,596 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:07:29,596 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:07:29,598 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:07:29,602 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-22 19:08:33,177 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 19:08:33,177 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 19:09:15,320 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 19:09:15,322 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:09:15,322 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:09:15,804 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:09:15,804 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 19:09:15,804 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 19:09:26,186 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 19:09:26,187 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:09:26,187 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:09:26,189 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:09:26,192 - LaptopPricePredictor - ERROR - Prediction error: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+Traceback (most recent call last):
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/laptop_price_predictor/models/prediction_model.py", line 86, in predict
+    raw_prediction = await loop.run_in_executor(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 602, in predict
+    Xt = transform.transform(Xt)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 1014, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/compose/_column_transformer.py", line 823, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 67, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 129, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 1283, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 295, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 1023, in transform
+    X_int, X_mask = self._transform(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/.venv/lib/python3.12/site-packages/sklearn/preprocessing/_encoders.py", line 213, in _transform
+    raise ValueError(msg)
+ValueError: Found unknown categories [<CpuBrand.INTEL_CORE_I9: 'Intel Core i9'>] in column 2 during transform
+2025-11-22 19:12:09,272 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 19:12:09,276 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 19:12:10,384 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 19:12:10,386 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:12:10,387 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:12:10,948 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:12:10,948 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 19:12:10,948 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 19:12:20,773 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 19:12:20,773 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 19:12:30,008 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 19:12:30,010 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 19:12:30,010 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 19:12:30,411 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 19:12:30,411 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 19:12:30,411 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 19:14:33,256 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 19:14:33,256 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 20:05:44,728 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 20:05:44,728 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 20:05:44,728 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 20:05:45,198 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 20:05:45,198 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 20:05:45,198 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 20:07:32,387 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 20:07:32,387 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 20:56:10,625 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 20:56:10,625 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 20:56:10,625 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 20:56:11,154 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 20:56:11,154 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 20:56:11,154 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 20:57:02,161 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2025-11-22 20:57:02,211 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2025-11-22 20:57:02,216 - LaptopPricePredictor - INFO - Prediction saved with ID: f941cf4e-3023-4cef-94da-7774f37e84ce
+2025-11-22 21:00:07,571 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 21:00:07,571 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2025-11-22 21:27:54,669 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2025-11-22 21:27:54,669 - LaptopPricePredictor - INFO - Loading model from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/linear_regression.pkl
+2025-11-22 21:27:54,669 - LaptopPricePredictor - INFO - Loading data from: /home/nirmal/Documents/LAPTOP_PRICE_PREDICTOR/ml_model/df.pkl
+2025-11-22 21:27:55,242 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2025-11-22 21:27:55,242 - LaptopPricePredictor - INFO - Prediction service initialized
+2025-11-22 21:27:55,242 - LaptopPricePredictor - INFO - All services initialized successfully
+2025-11-22 21:29:44,028 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2025-11-22 21:32:10,130 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2025-11-22 21:32:10,131 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-25 23:29:12,246 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:53:56,088 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 02:53:56,167 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:53:56,167 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 02:53:56,167 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 02:53:56,640 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 02:53:56,640 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 02:53:56,640 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 02:54:54,465 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:55:00,313 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 02:55:00,343 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:55:00,343 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 02:55:00,343 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 02:55:00,717 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 02:55:00,717 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 02:55:00,717 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 02:55:39,124 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 02:56:09,437 - LaptopPricePredictor - ERROR - MongoDB connection failed: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a14bacfb0e5dbc333498450, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 02:56:09,438 - LaptopPricePredictor - ERROR - Error saving prediction: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a14bacfb0e5dbc333498450, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 02:56:09,445 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.HP: 'HP'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 16, 'weight': 1.8, 'touchscreen': 0, 'ips': 1, 'ppi': 141.21, 'cpu_brand': <CpuBrand.INTEL_CORE_I7: 'Intel Core i7'>, 'hdd': 0, 'ssd': 512, 'gpu_brand': <GpuBrand.NVIDIA: 'Nvidia'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 02:56:39,730 - LaptopPricePredictor - ERROR - Error saving prediction: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a14bacfb0e5dbc333498450, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 02:57:53,541 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 02:57:53,570 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:57:53,570 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 02:57:53,570 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 02:57:54,022 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 02:57:54,022 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 02:57:54,022 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 02:58:26,563 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 02:58:26,564 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 02:59:39,181 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 02:59:39,212 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 02:59:39,212 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 02:59:39,213 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 02:59:39,673 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 02:59:39,673 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 02:59:39,673 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 03:03:12,282 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 03:03:12,283 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 19:32:58,948 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 19:32:59,005 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 19:32:59,005 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 19:32:59,005 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 19:32:59,502 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 19:32:59,502 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 19:32:59,502 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 19:34:18,177 - LaptopPricePredictor - ERROR - MongoDB connection failed: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a15a4bfccc9e237fa01bc67, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 19:38:17,083 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 19:38:17,137 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 19:38:17,137 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 19:38:17,137 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 19:38:17,606 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 19:38:17,607 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 19:38:17,607 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 19:41:08,387 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 19:41:08,387 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 19:44:41,892 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 19:44:41,940 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 19:44:41,940 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 19:44:41,940 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 19:44:42,419 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 19:44:42,419 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 19:44:42,419 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 19:48:57,464 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 19:48:57,465 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 19:48:59,024 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 19:48:59,077 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 19:48:59,077 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 19:48:59,077 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 19:48:59,560 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 19:48:59,560 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 19:48:59,560 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 19:50:51,908 - LaptopPricePredictor - ERROR - MongoDB connection failed: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a15a8a12cd4c7efc379fba9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-05-26 19:56:36,695 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 19:56:36,696 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 19:56:45,534 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 19:56:45,565 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 19:56:45,565 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 19:56:45,565 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 19:56:46,033 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 19:56:46,033 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 19:56:46,033 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 19:57:01,327 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.DELL: 'Dell'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:57:01,344 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2026-05-26 19:57:01,367 - LaptopPricePredictor - INFO - Prediction saved with ID: 8ec8db74-1d89-48b2-b916-3424e6e17110
+2026-05-26 19:58:38,517 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.APPLE: 'Apple'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:38,527 - LaptopPricePredictor - INFO - Prediction saved with ID: 27f13102-fb9b-4cb2-8134-702a2e161e82
+2026-05-26 19:58:38,533 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NOTEBOOK: 'Notebook'>, 'ram': 4, 'weight': 2.2, 'touchscreen': 0, 'ips': 0, 'ppi': 120.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I3: 'Intel Core i3'>, 'hdd': 1000, 'ssd': 0, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:38,541 - LaptopPricePredictor - INFO - Prediction saved with ID: 3e05490c-1f81-4e92-a8b4-fed264f9213a
+2026-05-26 19:58:38,544 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:38,547 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ASUS: 'Asus'>, 'type_name': <TypeName.GAMING: 'Gaming'>, 'ram': 16, 'weight': 2.5, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I7: 'Intel Core i7'>, 'hdd': 1000, 'ssd': 512, 'gpu_brand': <GpuBrand.NVIDIA: 'Nvidia'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:38,552 - LaptopPricePredictor - INFO - Prediction saved with ID: a9e893ab-dd15-40d4-bbe5-48986f72ed2c
+2026-05-26 19:58:38,554 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.APPLE: 'Apple'>, 'type_name': <TypeName.ULTRABOOK: 'Ultrabook'>, 'ram': 8, 'weight': 1.3, 'touchscreen': 0, 'ips': 1, 'ppi': 227.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.MAC: 'Mac'>}
+2026-05-26 19:58:38,558 - LaptopPricePredictor - INFO - Prediction saved with ID: 32595e51-965c-48df-8747-71038b7d065b
+2026-05-26 19:58:38,561 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:46,474 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NETBOOK: 'Netbook'>, 'ram': 8, 'weight': 2.0, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:46,480 - LaptopPricePredictor - INFO - Prediction saved with ID: f7e2fca2-a5d5-4c72-ad82-7fe15b77e82f
+2026-05-26 19:58:46,486 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:46,490 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:46,493 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:46,496 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:46,499 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:51,374 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NETBOOK: 'Netbook'>, 'ram': 8, 'weight': 4.3, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:51,381 - LaptopPricePredictor - INFO - Prediction saved with ID: c39495c8-71af-4534-a710-1d9e83bc3d83
+2026-05-26 19:58:51,387 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:51,391 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:51,394 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:51,397 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:51,400 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:54,708 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.NETBOOK: 'Netbook'>, 'ram': 8, 'weight': 2.9, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:54,714 - LaptopPricePredictor - INFO - Prediction saved with ID: 1beb3514-443b-43ee-863a-d6b08d86ba38
+2026-05-26 19:58:54,720 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:54,723 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:54,726 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:54,729 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:54,732 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:58,955 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.ACER: 'Acer'>, 'type_name': <TypeName.TWO_IN_ONE: '2 in 1 Convertible'>, 'ram': 8, 'weight': 2.9, 'touchscreen': 0, 'ips': 1, 'ppi': 141.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I5: 'Intel Core i5'>, 'hdd': 0, 'ssd': 256, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.WINDOWS: 'Windows'>}
+2026-05-26 19:58:58,961 - LaptopPricePredictor - INFO - Prediction saved with ID: e9c186a1-8f35-4440-854c-405844009c7b
+2026-05-26 19:58:58,968 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:58,972 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:58,975 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:58,978 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 19:58:58,980 - LaptopPricePredictor - INFO - Returning cached prediction
+2026-05-26 20:00:46,236 - LaptopPricePredictor - INFO - Making prediction for features: {'company': <Company.APPLE: 'Apple'>, 'type_name': <TypeName.ULTRABOOK: 'Ultrabook'>, 'ram': 16, 'weight': 1.4, 'touchscreen': 0, 'ips': 1, 'ppi': 227.0, 'cpu_brand': <CpuBrand.INTEL_CORE_I7: 'Intel Core i7'>, 'hdd': 0, 'ssd': 512, 'gpu_brand': <GpuBrand.INTEL: 'Intel'>, 'os': <OS.MAC: 'Mac'>}
+2026-05-26 20:00:46,241 - LaptopPricePredictor - INFO - Prediction saved with ID: 1e3a2712-cd83-44db-bfb9-103add41d19d
+2026-05-26 20:02:34,634 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 20:02:34,634 - LaptopPricePredictor - INFO - Cleanup completed successfully
+2026-05-26 20:02:36,638 - LaptopPricePredictor - INFO - Starting Laptop Price Predictor API
+2026-05-26 20:02:36,671 - LaptopPricePredictor - INFO - PostgreSQL tables ensured
+2026-05-26 20:02:36,671 - LaptopPricePredictor - INFO - Loading model from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/linear_regression.pkl
+2026-05-26 20:02:36,672 - LaptopPricePredictor - INFO - Loading data from: /Users/snehalsubedi/Desktop/Laptop-Price-Predictor-ML-using-Fast-api-master/ml_model/df.pkl
+2026-05-26 20:02:37,835 - LaptopPricePredictor - INFO - Model and data loaded successfully
+2026-05-26 20:02:37,835 - LaptopPricePredictor - INFO - Prediction service initialized
+2026-05-26 20:02:37,835 - LaptopPricePredictor - INFO - All services initialized successfully
+2026-05-26 20:03:42,169 - LaptopPricePredictor - INFO - MongoDB connection established successfully
+2026-05-26 20:04:25,560 - LaptopPricePredictor - INFO - Shutting down Laptop Price Predictor API
+2026-05-26 20:04:25,560 - LaptopPricePredictor - INFO - Cleanup completed successfully
